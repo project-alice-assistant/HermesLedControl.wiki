@@ -11,3 +11,5 @@ sudo ./slc_download.sh
 ```
 
 Sudo is required to install as we download the missing packages and create a log directory
+
+Follow the instructions on screen and everything should install nicely

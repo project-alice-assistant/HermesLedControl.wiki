@@ -1,4 +1,5 @@
 ###  Table of content
+- [Home](https://github.com/Psychokiller1888/snipsLedControl/wiki)
 - [Intro](https://github.com/Psychokiller1888/snipsLedControl/wiki/Intro)
 - [Installation & update](https://github.com/Psychokiller1888/snipsLedControl/wiki/Installation-&-update)
 - [Arguments customization](https://github.com/Psychokiller1888/snipsLedControl/wiki/Arguments-customization)

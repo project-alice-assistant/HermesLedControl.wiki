@@ -37,17 +37,32 @@ Here is a recap of all the arguments
 - --mqttServer: Defines to what mqtt server SLC should connect. Overrides snips.toml
 - --mqttPort: Defines what port t use to connect to mqtt. Overrides snips.toml
 - --clientId: Defines a client id. Overrides snips.toml
-- --hardware: Type of hardware in use, default: respeaker2, choices: respeaker2, respeaker4, respeakerMicArrayV2, neoPixelsSK6812RGBW, neoPixelsWS2812RGB, matrixvoice, default: respeaker2
+- --hardware: Type of hardware in use, default: respeaker2, default: respeaker2, choices: 
+  - respeaker2
+  - respeaker4
+  - respeakerMicArrayV2
+  - neoPixelsSK6812RGBW
+  - neoPixelsWS2812RGB
+  - matrixvoice
+  - googleAIY
+  - puregpio
 - --leds: Number of leds to control, default=3
 - --defaultBrightness: Set a default brightness for your leds, default=50
-- --pattern: The pattern to be used by SLC, choices: 'google', 'alexa', 'custom', default: google
+- --pattern: The pattern to be used by SLC, default: google, choices:
+  - 'google'
+  - 'alexa'
+  - 'kiboost'
+  - 'custom' 
 - --defaultState: Define if the leds should be active or not by default, choices: 'on', 'off', default: on
 - --gpioPin: Define the gpio pin wiring number to use when your leds use gpio
 - --vid: Define the vid pin wiring number to use when your leds use usb
 - --pid: Define the pid pin wiring number to use when your leds use usb
 - --matrixIp: [Matrix Voice] - Define the ip of your matrix voice, default: 127.0.0.1
 - --everloopPort: [Matrix Voice] - Define the everloop port, default: 20021
-- --offListener: Allows you to define which topics will trigger the off pattern, choices: hermes/hotword/toggleOn, hermes/tts/sayFinished, hermes/audioServer/playFinished, default: hermes/hotword/toggleOn
+- --offListener: Allows you to define which topics will trigger the off pattern, default: hermes/hotword/toggleOn, choices:
+  - hermes/hotword/toggleOn
+  - hermes/tts/sayFinished
+  - hermes/audioServer/playFinished, 
 - --pureGpioPinout: [Pure GPIO] - Define the broadcom gpio number of your leds, in the order you want them
 - --activeHigh: [Pure GPIO] - Define how your leds are controlled
 

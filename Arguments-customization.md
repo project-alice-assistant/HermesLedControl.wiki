@@ -63,8 +63,9 @@ Here is a recap of all the arguments
   - hermes/hotword/toggleOn
   - hermes/tts/sayFinished
   - hermes/audioServer/playFinished, 
-- --pureGpioPinout: [Pure GPIO] - Define the broadcom gpio number of your leds, in the order you want them
-- --activeHigh: [Pure GPIO] - Define how your leds are controlled
+- --pureGpioPinout: [Pure GPIO] - Define the broadcom gpio number of your leds, in the order you want them, default=[]
+- --activeHigh: [Pure GPIO] - Define how your leds are controlled, choices:True/False, default: True
+- --debug: Enable the debug mode for the console to return more informations, choices:True/False, default: False
 
 
 

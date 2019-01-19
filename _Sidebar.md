@@ -7,4 +7,4 @@
 - [Custom pattern](https://github.com/Psychokiller1888/snipsLedControl/wiki/Custom-pattern)
 - [Custom pattern Animations](https://github.com/Psychokiller1888/snipsLedControl/wiki/Custom-pattern---Animations)
 - [Custom pattern Available methods](https://github.com/Psychokiller1888/snipsLedControl/wiki/Custom-pattern---Available-methods)
-- [Heroes](https://github.com/Psychokiller1888/snipsLedControl/wiki/Heroes-that-didn't-leave-me-thirsty)
+- [Heroes](https://github.com/Psychokiller1888/snipsLedControl/wiki/Heroes-who-didn't-leave-me-thirsty)

@@ -2,6 +2,7 @@
 - [Home](https://github.com/Psychokiller1888/snipsLedControl/wiki)
 - [Intro](https://github.com/Psychokiller1888/snipsLedControl/wiki/Intro)
 - [Installation & update](https://github.com/Psychokiller1888/snipsLedControl/wiki/Installation-&-update)
+- [Run debug mode](https://github.com/Psychokiller1888/snipsLedControl/wiki/Run-in-debug-mode)
 - [Arguments customization](https://github.com/Psychokiller1888/snipsLedControl/wiki/Arguments-customization)
 - [MQTT Topics](https://github.com/Psychokiller1888/snipsLedControl/wiki/MQTT-Topics)
 - [Custom pattern](https://github.com/Psychokiller1888/snipsLedControl/wiki/Custom-pattern)

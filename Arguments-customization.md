@@ -40,7 +40,9 @@ Here is a recap of all the arguments
 - --hardware: Type of hardware in use, default: respeaker2, default: respeaker2, choices: 
   - respeaker2
   - respeaker4
+  - respeakerCoreV2
   - respeakerMicArrayV2
+  - respeaker6MicArray
   - neoPixelsSK6812RGBW
   - neoPixelsWS2812RGB
   - matrixvoice
@@ -54,6 +56,7 @@ Here is a recap of all the arguments
   - 'kiboost'
   - 'custom' 
 - --defaultState: Define if the leds should be active or not by default, choices: 'on', 'off', default: on
+- --endFrame: Respeakers, or apa102 led systems need an end frame. If your device is not working try either 255 or 0
 - --gpioPin: Define the gpio pin wiring number to use when your leds use gpio
 - --vid: Define the vid pin wiring number to use when your leds use usb
 - --pid: Define the pid pin wiring number to use when your leds use usb

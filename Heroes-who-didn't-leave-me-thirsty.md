@@ -3,6 +3,7 @@ A special page for some special people. A huge thank you for not letting me dyin
 - Philipp Kratochvil
 - Jakob Habedank
 - Jochen Entenmann
+- Steffen Richter
 
 
 

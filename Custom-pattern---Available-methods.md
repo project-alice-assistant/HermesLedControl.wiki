@@ -2,8 +2,6 @@
 These methods are available by default, but might not be implemented to display any led, depending on the pattern you use!
 You can use them to implement your own patterns in customLedPattern.py
 
-- start
-- stop
 - wakeup
 - listen
 - think

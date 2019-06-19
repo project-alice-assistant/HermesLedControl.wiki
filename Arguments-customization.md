@@ -77,8 +77,6 @@ This is not needed and is only here to provide you with an easy customization wa
 
 You want the speak pattern look like the think pattern? Add the argument `--speakPattern=think`
 
-- --startPattern: Define a program start led pattern
-- --stopPattern: Define a program stop pattern
 - --offPattern: Define an off led pattern
 - --idlePattern: Define an idle led pattern
 - --wakeupPattern: Define a wakeup led pattern

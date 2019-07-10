@@ -6,6 +6,7 @@ A special page for some special people. A huge thank you for not letting me dyin
 - Steffen Richter
 - Mike Lill
 - Jason Butts
+- Julius Wüstefeld
 
 
 *By the way, if you don't want your name here, just let me know!*

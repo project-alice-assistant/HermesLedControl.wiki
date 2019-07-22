@@ -8,4 +8,4 @@ Change logs permissions
 - `sudo chown -R pi logs`
 
 Run SLC, add need confiugurations for your hardware!!
-- `python main.py --debug=True`
+- `./venv/bin/python3.5 main.py --debug=True`

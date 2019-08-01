@@ -1,6 +1,7 @@
 Here the list of topics SLC subscribes to:
 
 - **hermes/hotword/default/detected**
+- **hermes/hotword/+/detected**
 - **hermes/tts/say**
 - **hermes/asr/textCaptured**
 - **hermes/asr/startListening**
@@ -20,6 +21,8 @@ Here the list of topics SLC subscribes to:
 - **hermes/leds/setupMode**: Trigger the setup mode led animation
 - **hermes/leds/connectionError**: Trigger the connection error led animation
 - **hermes/leds/onMessage**: Trigger the new message led animation
+- **hermes/leds/onStart**: Trigger the start led animation
+- **hermes/leds/onStop**: Trigger the stop led animation
 - **hermes/leds/doNotDisturb**: Trigger the do not disturb led animation
 - **hermes/leds/vadLed**: Some boards have onboard VAD led. Publish 1 or 0 to enable or disable it
 - **hermes/volume/set**: Some boards have onboard speaker volume setting. Publish an int in the hardware min and max range to set the volume accordingly

@@ -12,21 +12,21 @@ sudo systemctl start snipsledcontrol
 When editing snispledcontrol.service, check the Exec line.
 
 ```
-ExecStart=/usr/bin/python main.py
+ExecStart=SLCPATH/venv/bin/python3 main.py
 ```
 
 You can add arguments at the end, in fact, after the installation you should already have some! You want SLC to start with Kiboost animation instead?
 
 ```
-ExecStart=/usr/bin/python main.py --pattern=kiboost
+ExecStart=SLCPATH/venv/bin/python main.py --pattern=kiboost
 ```
 
 You can customize many aspects just with arguments. A complete list of the available arguments can be found typing:
 
 ```
 cd ~
-cd snipsLedControl
-python main.py --help
+cd snipsLedControl_vXXXXXXXX
+./venv/bin/python3 main.py --help
 ```
 
 
@@ -53,6 +53,7 @@ Here is a recap of all the arguments
 - --pattern: The pattern to be used by SLC, default: google, choices:
   - 'google'
   - 'alexa'
+  - 'projectalice'
   - 'kiboost'
   - 'custom' 
 - --defaultState: Define if the leds should be active or not by default, choices: 'on', 'off', default: on

@@ -16,6 +16,7 @@ You can use them to implement your own patterns in customLedPattern.py
 - conError
 - message
 - dnd
+- onVolumeSet
 - onButton1
 - onButton2
 - onButton3

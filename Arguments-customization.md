@@ -48,6 +48,7 @@ Here is a recap of all the arguments
   - matrixvoice
   - googleAIY
   - puregpio
+- --enableDoA: Enable sound Direction of Arrival. Resources greedy!, default: False
 - --leds: Number of leds to control, default=3
 - --defaultBrightness: Set a default brightness for your leds, default=50
 - --pattern: The pattern to be used by SLC, default: google, choices:

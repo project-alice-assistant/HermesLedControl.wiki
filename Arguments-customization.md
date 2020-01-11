@@ -1,31 +1,31 @@
-After installing, SLC adds a service that automatically start with your os.
+After installing, HLC adds a service that automatically start with your os.
 
-If you want to quick edit it to change a led pattern per exemple, stop SLC, edit the service and restart SLC
+If you want to quick edit it to change a led pattern per exemple, stop HLC, edit the service and restart HLC
 
 ```
-sudo systemctl stop snipsledcontrol
-sudo nano /etc/systemd/system/snipsledcontrol.service
+sudo systemctl stop hermesledcontrol
+sudo nano /etc/systemd/system/hermesledcontrol.service
 sudo systemctl daemon-reload
-sudo systemctl start snipsledcontrol
+sudo systemctl start hermesledcontrol
 ``` 
 
-When editing snispledcontrol.service, check the Exec line.
+When editing hermesledcontrol.service, check the Exec line.
 
 ```
-ExecStart=SLCPATH/venv/bin/python3 main.py
+ExecStart=HLCPATH/venv/bin/python3 main.py
 ```
 
-You can add arguments at the end, in fact, after the installation you should already have some! You want SLC to start with Kiboost animation instead?
+You can add arguments at the end, in fact, after the installation you should already have some! You want HLC to start with Kiboost animation instead?
 
 ```
-ExecStart=SLCPATH/venv/bin/python main.py --pattern=kiboost
+ExecStart=HLCPATH/venv/bin/python main.py --pattern=kiboost
 ```
 
 You can customize many aspects just with arguments. A complete list of the available arguments can be found typing:
 
 ```
 cd ~
-cd snipsLedControl_vXXXXXXXX
+cd hermesLedControl_vXXXXXXXX
 ./venv/bin/python3 main.py --help
 ```
 
@@ -34,9 +34,9 @@ Here is a recap of all the arguments
 
 # Arguments list
 
-- --mqttServer: Defines to what mqtt server SLC should connect. Overrides snips.toml
-- --mqttPort: Defines what port t use to connect to mqtt. Overrides snips.toml
-- --clientId: Defines a client id. Overrides snips.toml
+- --mqttServer: Defines to what mqtt server HLC should connect. Overrides any file configuration
+- --mqttPort: Defines what port t use to connect to mqtt. Overrides any file configuration
+- --clientId: Defines a client id. Overrides any file configuration
 - --hardware: Type of hardware in use, default: respeaker2, default: respeaker2, choices: 
   - respeaker2
   - respeaker4
@@ -51,7 +51,7 @@ Here is a recap of all the arguments
 - --enableDoA: Enable sound Direction of Arrival. Resources greedy!, default: False
 - --leds: Number of leds to control, default=3
 - --defaultBrightness: Set a default brightness for your leds, default=50
-- --pattern: The pattern to be used by SLC, default: google, choices:
+- --pattern: The pattern to be used by HLC, default: google, choices:
   - 'google'
   - 'alexa'
   - 'projectalice'

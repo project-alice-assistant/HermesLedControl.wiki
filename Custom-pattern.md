@@ -1,4 +1,4 @@
-If you want to create your own patterns, you can easily edit `/ledPatterns/CustomLedPattern.py` and start SLC by adding the argument `--pattern=custom`
+If you want to create your own patterns, you can easily edit `/ledPatterns/CustomLedPattern.py` and start HLC by adding the argument `--pattern=custom`
 
 If you are really proud of your pattern and think the world should be using it, well, contact me and we'll see to make it available by default :)
 

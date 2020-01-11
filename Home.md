@@ -1,4 +1,4 @@
-Welcome to the snipsLedControl wiki!
+Welcome to the HermesLedControl wiki!
 
 Well all this is free to use!
 

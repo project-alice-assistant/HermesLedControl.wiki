@@ -4,5 +4,5 @@ Stop the service
 CD to the directory
 - `cd hermesLedControl_vXXXXX`
 
-Run SLC, add needed configurations for your hardware!!
+Run HLC, add needed configurations for your hardware!!
 - `./venv/bin/python3 main.py --debug=True`

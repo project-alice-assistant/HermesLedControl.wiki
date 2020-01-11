@@ -1,4 +1,4 @@
-Here the list of topics SLC subscribes to:
+Here the list of topics HLC subscribes to:
 
 - **hermes/hotword/default/detected**
 - **hermes/hotword/+/detected**

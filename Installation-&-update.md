@@ -6,8 +6,8 @@ wget https://gist.githubusercontent.com/Psychokiller1888/a9826f92c5a3c5d03f34d18
 Run it
 
 ```
-sudo chmod +x slc_download.sh
-sudo ./slc_download.sh
+sudo chmod +x hlc_download.sh
+sudo ./hlc_download.sh
 ```
 
 Sudo is required to install as we download the missing packages and create a log directory

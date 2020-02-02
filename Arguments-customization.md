@@ -34,10 +34,15 @@ Here is a recap of all the arguments
 
 # Arguments list
 
+- --engine: What assistant engine are you using? Default: projectalice, choices:
+  - projectalice
+  - rhasspy
+  - snips
+- --pathToconfig: Defines where the mqtt configuration file is to be found. Default: /etc/snips.toml
 - --mqttServer: Defines to what mqtt server HLC should connect. Overrides any file configuration
 - --mqttPort: Defines what port t use to connect to mqtt. Overrides any file configuration
 - --clientId: Defines a client id. Overrides any file configuration
-- --hardware: Type of hardware in use, default: respeaker2, default: respeaker2, choices: 
+- --hardware: Type of hardware in use, default: respeaker2, choices: 
   - respeaker2
   - respeaker4
   - respeakerCoreV2

@@ -78,6 +78,7 @@ Here is a recap of all the arguments
 - --everloopPort: [Matrix Voice] - Define the everloop port, default: 20021
 - --pureGpioPinout: [Pure GPIO] - Define the broadcom gpio number of your leds, in the order you want them, default=[]
 - --activeHigh: [Pure GPIO] - Define how your leds are controlled, choices:True/False, default: True
+- --timeout: Animation timeout in seconds. After the specified time without animation change this will transition to idle. Defaults to 120 seconds. Use 0 or negative values to disable.
 - --hermesLedControlConfig: Define the configuration.yml file location for hermes led control, default: ~/.config/hermesLedControl/configuration.yml
 - --debug: Enable the debug mode for the console to return more informations, choices:True/False, default: False
 

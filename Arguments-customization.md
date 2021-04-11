@@ -40,11 +40,13 @@ Here is a recap of all the arguments
   - snips
 - --pathToconfig: Defines where the mqtt configuration file is to be found. Default: /etc/snips.toml
 - --mqttServer: Defines to what mqtt server HLC should connect. Overrides any file configuration
-- --mqttPort: Defines what port t use to connect to mqtt. Overrides any file configuration
+- --mqttPort: Defines what port to use to connect to mqtt. Overrides any file configuration
+- --mqttUsername: Defines what username to use to connect to mqtt. Overrides any file configuration
+- --mqttPassword: Defines what password to use to connect to mqtt. Overrides any file configuration
 - --clientId: Defines a client id. Overrides any file configuration
 - --hardware: Type of hardware in use, default: respeaker2, choices: 
-  - respeaker2
-  - respeaker4
+  - respeaker2Mics
+  - respeaker4MicArray
   - respeakerCoreV2
   - respeakerMicArrayV2
   - respeaker6MicArray
@@ -56,25 +58,27 @@ Here is a recap of all the arguments
 - --enableDoA: Enable sound Direction of Arrival. Resources greedy!, default: False
 - --leds: Number of leds to control, default=3
 - --defaultBrightness: Set a default brightness for your leds, default=50
+- --endFrame: Respeakers, or apa102 led systems need an end frame. If your device is not working try either 255 or 0
 - --pattern: The pattern to be used by HLC, default: google, choices:
   - 'google'
   - 'alexa'
   - 'projectalice'
   - 'kiboost'
-  - 'custom' 
+  - 'custom'
+- --offListener: Allows you to define which topics will trigger the off pattern, default: hermes/hotword/toggleOn, choices:
+  - hermes/hotword/toggleOn
+  - hermes/tts/sayFinished
+  - hermes/audioServer/playFinished
+- --enableDoA: Enables sound direction of arrival on hardware capable of it. Resources greedy!
 - --defaultState: Define if the leds should be active or not by default, choices: 'on', 'off', default: on
-- --endFrame: Respeakers, or apa102 led systems need an end frame. If your device is not working try either 255 or 0
 - --gpioPin: Define the gpio pin wiring number to use when your leds use gpio
 - --vid: Define the vid pin wiring number to use when your leds use usb
 - --pid: Define the pid pin wiring number to use when your leds use usb
 - --matrixIp: [Matrix Voice] - Define the ip of your matrix voice, default: 127.0.0.1
 - --everloopPort: [Matrix Voice] - Define the everloop port, default: 20021
-- --offListener: Allows you to define which topics will trigger the off pattern, default: hermes/hotword/toggleOn, choices:
-  - hermes/hotword/toggleOn
-  - hermes/tts/sayFinished
-  - hermes/audioServer/playFinished, 
 - --pureGpioPinout: [Pure GPIO] - Define the broadcom gpio number of your leds, in the order you want them, default=[]
 - --activeHigh: [Pure GPIO] - Define how your leds are controlled, choices:True/False, default: True
+- --hermesLedControlConfig: Define the configuration.yml file location for hermes led control, default: ~/.config/hermesLedControl/configuration.yml
 - --debug: Enable the debug mode for the console to return more informations, choices:True/False, default: False
 
 
@@ -84,6 +88,8 @@ This is not needed and is only here to provide you with an easy customization wa
 
 You want the speak pattern look like the think pattern? Add the argument `--speakPattern=think`
 
+- --startPattern: Define a program start led pattern
+- --stoptPattern: Define a program stop led pattern
 - --offPattern: Define an off led pattern
 - --idlePattern: Define an idle led pattern
 - --wakeupPattern: Define a wakeup led pattern
